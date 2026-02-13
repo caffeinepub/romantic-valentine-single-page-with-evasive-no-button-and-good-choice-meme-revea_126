@@ -1,0 +1,14 @@
+{
+  "backend/main.mo": "Defines an empty Motoko actor with no methods.",
+  "feature_evidence.json": "Empty feature evidence report structure with no listed features.",
+  "frontend-file-summaries.txt": "Contains prewritten summaries for four frontend files related to the Valentine's UI, styles, and Tailwind config.",
+  "frontend/index.css": "Tailwind base stylesheet defining OKLCH theme variables, dark mode overrides, and global body/background styling.",
+  "frontend/index.html": "HTML entry point that loads the React app via main.tsx.",
+  "frontend/src/App.tsx": "Main UI component implementing the Valentine question flow with a moving 'No' button and a celebratory 'Yes' screen.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages a backend actor, updating when the user's Internet Identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Internet Identity provider and hook for login, logout, and identity state management using Dfinity AuthClient.",
+  "frontend/src/index.css": "Romantic-themed Tailwind CSS variables, global background, typography, and custom utilities for shadows and text colors.",
+  "frontend/src/main.tsx": "Application entry mounting React with QueryClient and Internet Identity provider.",
+  "frontend/tailwind.config.js": "Tailwind config enabling dark mode, custom OKLCH color tokens, extended radii, fonts, and animation/plugins.",
+  "project_state.json": "Defines the project state for a romantic Valentine-themed single-page web app with an evasive 'No' button, a 'Yes' action that reveals a meme, and notes on design, features, and requirements for iPad Chrome."
+}

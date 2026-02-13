@@ -1,0 +1,20 @@
+{
+  "kind": "build_request",
+  "title": "No button evasive behavior (already implemented)",
+  "priority": "normal",
+  "requirements": [],
+  "constraints": [
+    "Frontend paths listed in SYSTEM_CONTEXT.frontend.immutablePaths must not be edited.",
+    "Keep all backend logic (if any) in the single Motoko actor at backend/main.mo; do not introduce additional backend services.",
+    "Do not serve images through the backend; render static assets directly from frontend/public/assets/generated when needed."
+  ],
+  "nonGoals": [
+    "Adding additional buttons beyond the existing \"Yes\" and \"No\" options.",
+    "Introducing backend state, persistence, or APIs for this UI-only behavior.",
+    "Changing the existing romantic theme, layout, or success-screen behavior unless explicitly requested."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

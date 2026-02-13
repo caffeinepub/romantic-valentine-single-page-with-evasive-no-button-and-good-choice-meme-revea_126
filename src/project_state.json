@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Interactive romantic-themed single-page Valentine prompt web page (HTML/CSS/JS) for iPad Chrome, with evasive 'No' button and a meme/image shown on 'Yes'.",
+  "architectural_notes": [
+    "Single-page interactive web app using HTML/CSS/JavaScript, designed to run in Chrome on iPad.",
+    "UI behavior: 'No' button moves away on hover to prevent clicking; 'Yes' triggers displaying an image/meme message."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-screen-valentine-prompt-page-that-asks-the-user-will-you-be-my-valentine-and-displays-exactly-two-prominent-options-yes-and-no",
+      "title": "Create a single-screen Valentine prompt page that asks the user: \"Will you be my Valentine?\" and displays exactly two prominent options: \"Yes\" and \"No\".",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-evasive-interaction-for-the-no-button-when-the-pointer-approaches-hover-pointerenter-or-the-user-attempts-to-tap-click-it-the-no-button-should-move-to-a-new-position-within-the-viewport-so-it-cannot-be-clicked",
+      "title": "Implement an evasive interaction for the \"No\" button: when the pointer approaches (hover/pointerenter) or the user attempts to tap/click it, the \"No\" button should move to a new position within the viewport so it cannot be clicked.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-user-clicks-yes-replace-the-prompt-interaction-with-a-celebratory-result-state-that-shows-a-meme-style-image-and-the-message-text-good-choice",
+      "title": "When the user clicks \"Yes\", replace the prompt interaction with a celebratory result state that shows a meme-style image and the message text: \"Good choice\".",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-romantic-visual-theme-using-a-pink-and-white-color-palette-romantic-typography-and-soft-ui-styling-cards-rounded-buttons-gentle-shadows-consistently-across-the-page",
+      "title": "Apply a cohesive romantic visual theme using a pink-and-white color palette, romantic typography, and soft UI styling (cards, rounded buttons, gentle shadows) consistently across the page.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-page-is-fully-interactive-and-works-well-on-ipad-chrome-with-responsive-layout-centered-content-large-tap-targets-no-hover-only-critical-behavior",
+      "title": "Ensure the page is fully interactive and works well on iPad Chrome with responsive layout (centered content, large tap targets, no hover-only critical behavior).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-required-generated-images-as-static-frontend-assets-under-frontend-public-assets-generated-and-render-them-directly-from-the-frontend-do-not-serve-images-through-the-backend",
+      "title": "Add the required generated images as static frontend assets under `frontend/public/assets/generated` and render them directly from the frontend (do not serve images through the backend).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build a romantic Valentine proposal web page with 'Yes'/'No' options where 'No' evades hover/click and clicking 'Yes' shows a 'Good choice' meme/image; pink/white theme; runs in Chrome on iPad.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Romantic Valentine single-page with evasive “No” button and “Good choice” meme reveal",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

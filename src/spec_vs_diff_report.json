@@ -1,0 +1,27 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-13T08:17:48.645Z",
+  "summary": "BuildRequest contains no explicit requirements or acceptance criteria. The only change is a modification to project_state.json adding/maintaining feature metadata (including REQ-1..REQ-6 references) and a new_feature_requests entry.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Added/updated project metadata describing multiple features and associating them with REQ-1..REQ-6, despite the BuildRequest having no requirements.",
+      "reason": "The BuildRequest explicitly states \"Requirements: none\" and provides no REQ-* items, but the diff introduces/maintains requirement IDs and feature definitions in project_state.json.",
+      "evidence": [
+        "project_state.json"
+      ]
+    },
+    {
+      "description": "Added a new_feature_requests entry (AR-1) describing a Valentine proposal page feature request.",
+      "reason": "No new feature request was asked for in the BuildRequest; the diff adds a pending request entry in project_state.json.",
+      "evidence": [
+        "project_state.json"
+      ]
+    }
+  ],
+  "confidence": 0.78,
+  "changed_files": [
+    "project_state.json"
+  ]
+}
